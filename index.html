@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎄 Experiência Natalina</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Tela Inicial -->
+    <section id="welcome-screen" class="screen active">
+        <div class="snowflakes" aria-hidden="true">
+            <div class="snowflake">❅</div>
+            <div class="snowflake">❆</div>
+            <div class="snowflake">❅</div>
+            <div class="snowflake">❆</div>
+            <div class="snowflake">❅</div>
+            <div class="snowflake">❆</div>
+            <div class="snowflake">❅</div>
+            <div class="snowflake">❆</div>
+            <div class="snowflake">❅</div>
+            <div class="snowflake">❆</div>
+        </div>
+
+        <div class="welcome-content">
+            <button id="start-btn" class="christmas-btn small">
+                🎄 Clique para uma experiência natalina �
+            </button>
+        </div>
+    </section>
+
+    <!-- Tela de Natal -->
+    <section id="christmas-screen" class="screen">
+        <div class="snowflakes" aria-hidden="true">
+            <div class="snowflake">❅</div>
+            <div class="snowflake">❆</div>
+            <div class="snowflake">❅</div>
+            <div class="snowflake">❆</div>
+            <div class="snowflake">❅</div>
+            <div class="snowflake">❆</div>
+            <div class="snowflake">❅</div>
+            <div class="snowflake">❆</div>
+            <div class="snowflake">❅</div>
+            <div class="snowflake">❆</div>
+        </div>
+
+        <div class="christmas-content">
+            <div class="greeting-card">
+                <div class="card-header">
+                    <span class="bell">🔔</span>
+                    <span class="bell">🔔</span>
+                </div>
+
+                <div class="christmas-image">
+                    <img src="foto-natal.png" alt="Foto de Natal" class="photo">
+                </div>
+
+                <h1 class="merry-christmas">
+                    <span class="text-gold">✨</span>
+                    Feliz Natalina!
+                    <span class="text-gold">✨</span>
+                </h1>
+
+                <div class="message-box">
+                    <p class="christmas-message">
+                        Que neste Natal, o amor de Deus
+                        preencha seu coração e sua casa.
+                        Que cada momento seja repleto de alegria,
+                        carinho e muitas bênçãos.
+                        <br><br>
+                        <strong>🌟 Feliz Natalina 🌟</strong>
+                    </p>
+                </div>
+
+                <div class="music-player">
+                    <div class="music-icon">🎵</div>
+                    <p class="music-text">Música Natalina Tocando...</p>
+                    <button id="music-toggle" class="music-btn">
+                        <span id="music-status">⏸️ Pausar</span>
+                    </button>
+                </div>
+
+                <div class="footer-decorations">
+                    <span>🎄</span>
+                    <span>🎁</span>
+                    <span>⛄</span>
+                    <span>🦌</span>
+                    <span>🎄</span>
+                </div>
+            </div>
+
+            <button id="back-btn" class="christmas-btn secondary">
+                ← Voltar ao Início
+            </button>
+        </div>
+    </section>
+
+    <!-- Áudio de Natal -->
+    <audio id="christmas-music" loop>
+        <source src="musica-natal.m4a" type="audio/mp4">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
